@@ -1,4 +1,4 @@
-# 🏦 Banking Encapsulation System
+# 🏦 Bank Management System 
 
 A console-based banking application built using Java, showcasing **Encapsulation** through data hiding, controlled access, and transaction validation.
 
